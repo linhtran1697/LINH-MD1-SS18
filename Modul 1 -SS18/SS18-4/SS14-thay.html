@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./SS18-4.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Quản lý danh sách sinh viên</h1>
+    <div class="container">
+      <form action="">
+        <div class="form-row">
+          <input id="name" type="text" placeholder="Tên sinh viên" />
+          <input id="age" type="number" placeholder="Tuổi" />
+          <button onclick="addStudent()">Thêm sinh viên</button>
+        </div>
+        <div class="form-row">
+          <input id="class" type="text" placeholder="Lớp" />
+          <button id="btn-add" class="btn-add">Thêm sinh viên</button>
+          <button id="btn-update" class="btn-update">Câp Nhật</button>
+        </div>
+        <input
+          id="search"
+          type="text"
+          placeholder="Tìm kiếm sinh viên..."
+          style="width: 100%" 
+          onkeyup="searchStudent"()>
+      </form>
+      <table>
+        <thead>
+          <tr>
+            <th>Tên</th>
+            <th>Tuổi</th>
+            <th>Lớp</th>
+            <th>Hành động</th>
+          </tr>
+        </thead>
+        <tbody id ="studentList"></tbody>
+      </table>
+    </div>
+    <script src="./SS18-4.js"></script>
+  </body>
+</html>
